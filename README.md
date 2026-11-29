@@ -1,7 +1,7 @@
 # Flexible Disassembly Simulation Tool
 
 > **⚠️ Note**
-> The associated research article for this repository is currently under review. Information such as DOI, citation format, and license will be updated after the article is published.
+> The associated research article for this repository is currently under review. Information such as DOI and citation format will be updated after the article is published.
 
 ![Version](https://img.shields.io/badge/version-2025--09-blue)
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange)
@@ -98,7 +98,7 @@ Table 1.1 provides an overview of the framework documentation.
     </tr>
     <tr>
       <td><a href="docs/parameter_reference.md">parameter_reference.md</a></td>
-      <td>Reference for all 50 simulation parameters with implementation status</td>
+      <td>Reference for all 48 simulation parameters with implementation status</td>
     </tr>
     <tr>
       <td><a href="docs/limitations.md">limitations.md</a></td>
@@ -212,7 +212,7 @@ pip install -r requirements.txt
 <!-- ================================================== -->
 ## 3. System Architecture
 
-The framework implements a discrete event simulation (DES) model for disassembly systems. The conceptual model (Figure 3.1) abstracts the system into four interconnected sub-models:
+The framework implements a discrete event simulation (DES) model for disassembly systems. The conceptual model (Figure 3.1) abstracts the system into four interconnected elements:
 - the product spectrum, defining product variants and their component structures,
 - the process model, representing sequential disassembly steps assigned to each product variant,
 - the structural model, describing connected system elements (workstations) with their resources, and
@@ -449,7 +449,7 @@ This research was conducted at the Institute for Machine Tools and Industrial Ma
 
 
 ## License
-This repository and its contents are licensed under the [MIT License](./LICENSE).
+This repository and its contents are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](./LICENSE).
 
 
 

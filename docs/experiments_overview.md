@@ -408,7 +408,7 @@ The validation results across these eight experiments are summarized in Table 2.
 
 **Conclusion**
 
-The six validation scenarios demonstrated the validity of the framework, with five of the six scenarios passing a ±20% validation threshold. Two scenarios required sensitivity adjustments: Scenario 03 was calibrated using a queue delay adjustment to account for the high process variability (CV = 79.4%), improving the deviation from -28.0% to -6.6%. Scenario 06 was recalibrated with reduced processing times to investigate a bottleneck behavior.
+The six validation scenarios demonstrated the validity of the framework, with three of the six scenarios showing lead time deviations below 5% (four after reducing the bottleneck processing times in Scenario 06). Two scenarios required sensitivity adjustments: Scenario 03 was calibrated using a queue delay adjustment to account for the high process variability (CV = 79.4%), improving the deviation from -28.0% to -6.6%. Scenario 06 was recalibrated with reduced processing times to investigate a bottleneck behavior.
 
 For more insights into the validation results, please refer to the associated scientific article.
 
@@ -697,7 +697,7 @@ Scenario 04 (exp15) demonstrated an average lead time deviation of +4.6% for a w
 <br>
 
 Scenario 05 (exp16) demonstrated an average lead time deviation of +11.2% for a mixed product scenario (6HD/1TL/1SA/2RD) in a workshop layout. All POs were completed in both the simulation and the real experiment. The NCT ranged from 49 to 738 minutes across the mixed-product scenario, with RD products experiencing the highest blocking (avg. 721 min NCT at POs 6 and 8) due to congestion. As shown in Table 3.5, individual PO deviations vary significantly by product type (ranging from -28.9% to +59.1%), due to different queuing patterns between the simulation and reality. <br>
-**Note:** In the actual experiment, each PO was processed at a freely available workstation. In the simulation, FIFO routing was used, which resulted in different queuing delays for later arrivals.
+**Note:** In the actual experiment, each PO was processed at a freely available workstation. In the simulation, POs were assigned to the workstations in a fixed rotation, regardless of their current load, which resulted in different queuing delays for individual POs.
 
 <details>
 <summary><strong>Table 3.5.</strong> Lead times (scenario 05, exp16)</summary>
@@ -1039,7 +1039,7 @@ Scenario 04 (exp15) showed an average utilization deviation of +7.6 pp across th
 <br>
 
 Scenario 05 (exp16) showed an average utilization deviation of -3.7 pp. Individual station deviations ranged from -27.8 pp to +29.3 pp. <br>
-**Note:** The significant variation reflects different PO-to-station assignment patterns. The simulation was configured to utilize FIFO load balancing, which distributed the workload differently than in the real experiments (see Table 4.5).
+**Note:** The significant variation reflects different PO-to-station assignment patterns. The simulation assigns POs to the workstations in a fixed rotation, regardless of their current load, which distributed the workload differently than in the real experiments (see Table 4.5).
 
 <details>
 <summary><strong>Table 4.5.</strong> Station statistics (scenario 05, exp16)</summary>

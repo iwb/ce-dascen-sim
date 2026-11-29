@@ -157,7 +157,7 @@ The key features of the simulation framework have been tested and verified throu
     <tr>
       <td>21</td>
       <td>Real-world validation</td>
-      <td>Validated against the Smart Production Lab data achieving a 100% completion rate across 6 scenarios</td>
+      <td>Validated against the Smart Production Lab data across 6 scenarios</td>
     </tr>
   </tbody>
 </table>

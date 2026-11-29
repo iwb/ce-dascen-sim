@@ -21,4 +21,4 @@ Run IDs: `S1`–`S6` = scenarios 01–06, `S3s`/`S6s` = sensitivity runs. Simula
 - **Lead time:** Averaged over the POs completed in both the simulation and the real experiment. Unfinished POs are marked as DNF in `Calc_LeadTime`.
 - **Utilization:** Busy time / total time per workstation, averaged over all workstations. Factory values are taken 1:1 from the dataset. Deviation in percentage points.
 - **Deviations** are calculated from averages and totals, not as the mean of individual deviations.
-- **Assessment:** Pass if the lead time and component deviations are within ±20 % and the utilization deviation within ±20 pp.
+- **Assessment:** Pass if the lead time and component deviations are within ±20 % and the utilization deviation within ±20 pp. This threshold is set as an internal plausibility check.
